@@ -40,7 +40,7 @@ This has three phases:
 * Assignment - when you assign the job to a pilot using the office terminal
 * Initiation - when you launch the ship in the hangar after doing repairs/refuelling 
 
-The first job your receive is already on the terminal (email tab) for you - doesn't require discovery. Subsequent jobs are found around the space station. When you discover a job, it will appear in your terminal (jobs tab). If you have an available pilot of a high enough level to match the tier of that job, you can assign him to it. 
+The first job you receive is already in the terminal (email tab) waiting for you - doesn't require discovery in the external world. Subsequent jobs are found around the space station. When you discover a job, it will appear in your terminal (jobs tab). If you have an available pilot of a high enough level to match the tier of that job, you can assign him to it. 
 
 ## Pilots
 You start with two pilots, both of which are tier 1. These can be assigned one job each. The job that the npc gives on the first day you cannot be assigned on that day, since you only have two pilots. This introduces the idea of a backlog and gives the player options. More pilots can be purchased later in the game. 
