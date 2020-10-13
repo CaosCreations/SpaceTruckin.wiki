@@ -50,3 +50,6 @@ The player will be introduced to upgrades on the second day after they discover 
 
 ## Tutorial 
 On the first day, the player will have a "tour guide" who will show them around the station and explain the mechanics along the way. On the second day, the player will be guided but will have more freedom to explore and make their own decisions. By day three, the tutorial is over. 
+
+## Subsequent days 
+The pattern will be similar to the tutorial in terms of the main activities that the player will be doing. But they will have the freedom to explore and do tasks in whatever order they wish. More jobs will become available over time, and as the player generates more cash, they will be able to afford further ship upgrades and new pilots. If the faction system is implemented, faction-specific npc's will appear around the station and will offer jobs and lore insights. 
