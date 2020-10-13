@@ -43,7 +43,7 @@ This has three phases:
 The first job you receive is already in the terminal (email tab) waiting for you - doesn't require discovery in the external world. This is just for the purpose of the tutorial segment. Subsequent jobs are found around the space station. When you discover a job, it will appear in your terminal (jobs tab). If you have an available pilot of a high enough level to match the tier of that job, you can assign him to it. 
 
 ## Pilots
-You start with two pilots, both of which are tier 1. These can be assigned one job each. The job that the npc gives on the first day you cannot be assigned on that day, since you only have two pilots. This introduces the idea of a backlog and gives the player options. More pilots can be purchased later in the game. 
+You start with two pilots, both of which are tier 1. These can be assigned one job each. The job that the npc gives you on the first day you cannot be assigned on that day, since you only have two pilots. This introduces the idea of a backlog and gives the player options. More pilots can be purchased later in the game. 
 
 ## Upgrades 
 The player will be introduced to upgrades on the second day after they discover a tier 2 job (one that requires a higher level ship than they currently have). They will then upgrade one of their ships to level 2, which will allow them to assign the corresponding pilot to the tier 2 job. There are no "slots", the upgrade simply levels up the ship, which unlocks more advanced and profitable jobs. 
