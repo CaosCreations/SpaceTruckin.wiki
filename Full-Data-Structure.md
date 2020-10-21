@@ -1,1 +1,1 @@
-https://imgur.com/gallery/jJfqcwP
+https://docs.google.com/document/d/1JdPHu8U9EyktTMqmDrinnzYfDysPW-aAKVT2E5HDH4U/edit?usp=sharing
